@@ -1,0 +1,18 @@
+{
+    "name": "tecno/updelmvc",
+    "description": "pray",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Controllers\\": "app/Controllers/",
+            "Models\\": "app/Models/",
+            "Libraries\\": "app/Libraries/"
+        }
+    },
+    "authors": [
+        {
+            "name": "god"
+        }
+    ],
+    "require": {}
+}
